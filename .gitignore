@@ -1,0 +1,8 @@
+*.mp3
+*.wav
+*.m4a
+*.mp4
+__pycache__/
+*.pyc
+Thumbs.db
+GITIGNORE
